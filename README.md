@@ -16,7 +16,8 @@ Excel / Python (Pandas)
 
 
 # Task 2: Data Visualization and Storytelling
-![Uploading Code_Generated_Image.png…]()
+<img width="2928" height="1668" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/432320a2-4cc3-4073-b82d-d40033d244d9" />
+
 
 ## About the Task
 
