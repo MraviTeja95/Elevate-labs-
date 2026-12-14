@@ -61,3 +61,30 @@ I also prepared a visual report explaining the important findings.
 Through this task, I learned how data visualization helps in understanding business performance. I also understood how to select suitable charts, identify trends, and explain important findings in a simple way.
 
 This task helped me improve my data analysis and storytelling skills.
+
+# Task 3 - SQL for Data Analysis
+
+## About
+This is my third task for the Data Analyst Internship at Elevate Labs. I used SQLite Online to work with a sample E-commerce database and perform SQL analysis.
+
+## Tools Used
+- SQLite Online
+- SQL
+- GitHub
+
+## What I Did
+- Created tables and inserted sample data.
+- Used SELECT, WHERE, ORDER BY, and GROUP BY.
+- Practiced INNER, LEFT, and RIGHT JOIN.
+- Used SUM, AVG, and subqueries.
+- Created views and indexes.
+- Captured screenshots of query results.
+
+## What I Learned
+I learned how to retrieve, filter, combine, and analyze data using SQL. I also understood how to handle basic SQL errors.
+
+## Conclusion
+This task helped me improve my SQL knowledge and gain practical experience in data analysis.
+
+**Internship:** Elevate Labs - Data Analyst  
+**Task:** 3 - SQL for Data Analysis
