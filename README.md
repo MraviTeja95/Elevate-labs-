@@ -16,6 +16,7 @@ Excel / Python (Pandas)
 
 
 # Task 2: Data Visualization and Storytelling
+![Uploading Code_Generated_Image.png…]()
 
 ## About the Task
 
