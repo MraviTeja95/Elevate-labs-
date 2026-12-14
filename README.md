@@ -53,7 +53,7 @@ I also prepared a visual report explaining the important findings.
 ## Files Included
 
 - **Sales_Storytelling_Report.pdf** – Contains the visualizations, findings, and business recommendations.
-- **powerbi_dashboard.png** – Screenshot of the Power BI dashboard.
+
 
 ## Conclusion
 
