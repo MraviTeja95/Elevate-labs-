@@ -13,3 +13,49 @@ This is my Task 1 submission for the Elevate Labs Data Analyst Internship. I wor
 
 ## Tools
 Excel / Python (Pandas)
+
+
+# Task 2: Data Visualization and Storytelling
+
+## About the Task
+
+This task is part of my Data Analyst Internship at Elevate Labs.
+
+The main aim of this task is to understand sales data using different charts and visualizations. I worked with the Superstore sales dataset to identify sales trends, compare different product categories, and understand which regions performed better.
+
+## Tools Used
+
+- Power BI
+- Superstore Sales Dataset
+
+## What I Did
+
+I analyzed the Superstore sales data and used visualizations to understand the overall sales performance.
+
+I focused on:
+- Analyzing total sales and yearly sales growth.
+- Comparing sales across different regions.
+- Finding the top-performing product categories.
+- Understanding monthly sales trends.
+- Identifying useful insights from the charts.
+
+I also prepared a visual report explaining the important findings.
+
+## Key Findings
+
+- Total sales were approximately $2.26 million.
+- Sales increased by around 50% from 2015 to 2018.
+- The West region had the highest sales.
+- Phones and Chairs were among the top-selling sub-categories.
+- September, November, and December showed strong sales performance.
+
+## Files Included
+
+- **Sales_Storytelling_Report.pdf** – Contains the visualizations, findings, and business recommendations.
+- **powerbi_dashboard.png** – Screenshot of the Power BI dashboard.
+
+## Conclusion
+
+Through this task, I learned how data visualization helps in understanding business performance. I also understood how to select suitable charts, identify trends, and explain important findings in a simple way.
+
+This task helped me improve my data analysis and storytelling skills.
