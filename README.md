@@ -88,3 +88,34 @@ This task helped me improve my SQL knowledge and gain practical experience in da
 
 **Internship:** Elevate Labs - Data Analyst  
 **Task:** 3 - SQL for Data Analysis
+
+
+
+
+
+
+
+
+
+Task 5 – Exploratory Data Analysis (EDA)
+
+In this task, I worked on the Titanic dataset containing 891 passenger records and 12 columns. I explored the dataset using Pandas, handled missing values, checked for duplicates and performed statistical analysis.
+
+I used histograms, boxplots, scatterplots, heatmaps and pairplots to understand the data distribution and relationships between different variables.
+
+Key Findings
+
+- Out of 891 passengers, 342 survived.
+- The overall survival rate was 38.38%.
+- Female passengers had a higher survival rate than male passengers.
+- First-class passengers had better survival rates than third-class passengers.
+
+What I Learned
+
+Through this task, I learned how to handle missing data, identify outliers, understand correlations and interpret different visualizations. I also learned how to extract meaningful insights from raw data and present my findings in a structured report.
+
+Tools Used
+
+Python, Pandas, Matplotlib, Seaborn and Jupyter Notebook.
+
+
