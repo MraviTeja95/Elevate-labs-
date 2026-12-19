@@ -91,28 +91,107 @@ This task helped me improve my SQL knowledge and gain practical experience in da
 
 
 
-Task 4 – Superstore dashboard design
+Task 4 – Superstore Dashboard Design
+Project Overview
+
+This project analyses annual Superstore sales and profit data from 2014 to 2017 to answer one key business question:
+
+Did higher sales also lead to improved profitability?
+
+Four dashboard mockups were designed to present the overall business performance, sales trends, profit trends, and a detailed analysis of 2017.
+
+Key Findings
+Sales increased by 20.4% in 2017.
+Profit increased by 14.2% in 2017.
+Profit margin decreased from 13.4% to 12.7%.
+
+These findings show that although sales and profit increased, profitability did not grow at the same pace as sales.
+
+Dashboard Components
+
+The project includes four dashboard views:
+
+Overall Performance – Overview of key sales and profit KPIs.
+Sales Trends – Annual sales performance from 2014 to 2017.
+Profit Trends – Annual profit and profit margin analysis.
+2017 Performance Analysis – Closer examination of sales growth, profit growth, and margin changes.
+Key Features
+KPI calculations for sales, profit, and profit margin.
+Annual performance comparisons.
+Proposed year-filter functionality.
+Answers to seven dashboard-related interview questions.
+Four dashboard mockups designed to support business decision-making.
+Key Insight
+
+The 2017 results demonstrate why dashboards should display both profit and profit margin alongside sales. Higher revenue does not necessarily mean improved profitability.
+
+Order-level data would be required to investigate the reasons behind the decline in profit margin.
+
+Project Report
+
+The complete seven-page report includes all four dashboard mockups, KPI calculations, proposed filter behaviour, and answers to the seven interview questions.
+
+📄 View Task 4 Dashboard Report (PDF)
+
+Data Source
+
+Superstore Annual Sales Summary
+
+Task: Task 4 – Superstore Dashboard Design
+Period: 2014–2017
+Focus: Sales Performance, Profitability Analysis, and Dashboard Design
 
 
-I used annual Superstore sales and profit figures from 2014 to 2017 to answer one question: did higher sales also improve profitability? I designed four dashboard mockups covering the overall results, sales trends, profit trends and a closer look at 2017.
+Task 5 – Titanic Exploratory Data Analysis (EDA)
+Project Overview
 
-In 2017, sales rose 20.4% and profit rose 14.2%. Profit margin fell from 13.4% to 12.7%. This helped me understand why it is worth showing both profit and margin on a dashboard. The annual totals show when the margin fell. I would need order-level data to investigate the cause.
+This project explores the Titanic passenger dataset using Python to understand how different factors influenced passenger survival.
 
-The [seven-page report](./Ravi_Task4_Dashboard_Report.pdf) includes the four views, KPI calculations, proposed year-filter behavior and answers to the seven interview questions.
+The analysis uses Pandas, Matplotlib, and Seaborn to investigate survival patterns based on sex, passenger class, age, and fare.
 
-[Data source – Superstore annual sales summary](https://rstudio-pubs-static.s3.amazonaws.com/1396623_5280ec7d863747b9ac8018b37f9ee8fb.html)      
+Key Findings
+Total passengers analysed: 891
+Passengers survived: 342
+Overall survival rate: 38.38%
+First-class survival rate: 62.96%
+Third-class survival rate: 24.24%
 
+The analysis highlights differences in survival rates across passenger groups, particularly by ticket class.
 
+Tools & Technologies
+Python
+Pandas
+Matplotlib
+Seaborn
+Jupyter Notebook
+Google Colab
+Analysis Performed
+Data loading and inspection.
+Data cleaning and preprocessing.
+Handling missing values.
+Exploratory data analysis.
+Survival analysis by sex.
+Survival comparison by passenger class.
+Age and fare distribution analysis.
+Data visualization using charts and plots.
+Project Files
+PDF Report: Contains visualizations, key findings, and answers to interview questions.
+Jupyter Notebook: Contains data cleaning steps, validation checks, analysis, and visualizations.
+How to Run the Analysis
+Open the Jupyter Notebook or upload it to Google Colab.
+Place train.csv.xlsx or train.csv in the working directory.
+Run the notebook cells in order.
+If neither local file is available, the notebook loads the public Titanic CSV dataset.
+Important Note
 
+The PDF report uses the original notebook outputs. The revised code preserves numeric ticket IDs, but it has not been rerun against the original workbook.
 
-Task 5 – Titanic exploratory data analysis
+Conclusion
 
+The exploratory analysis shows that survival was not evenly distributed among Titanic passengers. Passenger class was an important factor, with first-class passengers having a substantially higher survival rate than third-class passengers.
 
-I used Python, Pandas, Matplotlib and Seaborn to explore how survival varied by sex, ticket class, age and fare. Of the 891 passengers in the dataset, 342 survived (38.38%). Survival was 62.96% in first class and 24.24% in third class.
+This project demonstrates practical skills in Python-based data cleaning, exploratory data analysis, statistical summaries, and data visualization.
 
-PDF report includes the charts, findings and interview answers.
-Jupyter notebook contains the cleaning steps, checks and plots.
-Running the analysis
-Open the notebook in Jupyter or Google Colab and run the cells in order. It reads train.csv.xlsx or train.csv from the working directory. If neither is present, it loads the public Titanic CSV.
-
-The report uses the original notebook outputs. The revised code preserves numeric ticket IDs and has not been rerun against the original workbook.
+Task: Task 5 – Titanic Exploratory Data Analysis
+Dataset: Titanic Passenger Dataset
+Focus: Data Cleaning, Survival Analysis, EDA, and Visualization
