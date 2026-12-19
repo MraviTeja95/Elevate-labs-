@@ -91,38 +91,7 @@ This task helped me improve my SQL knowledge and gain practical experience in da
 
 
 
-
-
-
-
-
-
-Task 5 – Exploratory Data Analysis (EDA)
-
-In this task, I worked on the Titanic dataset containing 891 passenger records and 12 columns. I explored the dataset using Pandas, handled missing values, checked for duplicates and performed statistical analysis.
-
-I used histograms, boxplots, scatterplots, heatmaps and pairplots to understand the data distribution and relationships between different variables.
-
-Key Findings
-
-- Out of 891 passengers, 342 survived.
-- The overall survival rate was 38.38%.
-- Female passengers had a higher survival rate than male passengers.
-- First-class passengers had better survival rates than third-class passengers.
-
-What I Learned
-
-Through this task, I learned how to handle missing data, identify outliers, understand correlations and interpret different visualizations. I also learned how to extract meaningful insights from raw data and present my findings in a structured report.
-
-Tools Used
-
-Python, Pandas, Matplotlib, Seaborn and Jupyter Notebook.
-
-
-
-
-
- Task 4 – Superstore dashboard design
+Task 4 – Superstore dashboard design
 
 
 I used annual Superstore sales and profit figures from 2014 to 2017 to answer one question: did higher sales also improve profitability? I designed four dashboard mockups covering the overall results, sales trends, profit trends and a closer look at 2017.
@@ -131,4 +100,19 @@ In 2017, sales rose 20.4% and profit rose 14.2%. Profit margin fell from 13.4% t
 
 The [seven-page report](./Ravi_Task4_Dashboard_Report.pdf) includes the four views, KPI calculations, proposed year-filter behavior and answers to the seven interview questions.
 
-[Data source – Superstore annual sales summary](https://rstudio-pubs-static.s3.amazonaws.com/1396623_5280ec7d863747b9ac8018b37f9ee8fb.html)
+[Data source – Superstore annual sales summary](https://rstudio-pubs-static.s3.amazonaws.com/1396623_5280ec7d863747b9ac8018b37f9ee8fb.html)      
+
+
+
+
+Task 5 – Titanic exploratory data analysis
+
+
+I used Python, Pandas, Matplotlib and Seaborn to explore how survival varied by sex, ticket class, age and fare. Of the 891 passengers in the dataset, 342 survived (38.38%). Survival was 62.96% in first class and 24.24% in third class.
+
+PDF report includes the charts, findings and interview answers.
+Jupyter notebook contains the cleaning steps, checks and plots.
+Running the analysis
+Open the notebook in Jupyter or Google Colab and run the cells in order. It reads train.csv.xlsx or train.csv from the working directory. If neither is present, it loads the public Titanic CSV.
+
+The report uses the original notebook outputs. The revised code preserves numeric ticket IDs and has not been rerun against the original workbook.
